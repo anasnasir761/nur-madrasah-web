@@ -22821,7 +22821,7 @@ ajn:function ajn(){},
 alf:function alf(a,b){this.d=a
 this.w=b},
 bi6(a){var s=new A.ahl(a)
-return new A.nP(A.aI(a.h(0,"id")),A.bq(a.h(0,"friendly_name")),B.b.qm(B.X3,new A.ahh(a),new A.ahi()),B.b.qm(B.VK,new A.ahj(a),new A.ahk()),s.$1("created_at"),s.$1("updated_at"))},
+return new A.nP(A.aI(a.h(0,"id")),A.bq(a.h(0,"friendly_name")),B.b.qm(B.X4,new A.ahh(a),new A.ahi()),B.b.qm(B.VK,new A.ahj(a),new A.ahk()),s.$1("created_at"),s.$1("updated_at"))},
 md:function md(a,b){this.a=a
 this.b=b},
 l_:function l_(a,b){this.a=a
@@ -43290,7 +43290,7 @@ as0(){var s=this,r=s.r
 if(r==null){r=s.r=new A.Rv(s.c)
 r.d=new A.ahc(s)}return r},
 UT(a){var s,r=this
-if(B.b.m(B.X4,a.type)){s=r.as0()
+if(B.b.m(B.X5,a.type)){s=r.as0()
 s.toString
 s.saKY(r.c.$0().e_(5e5))
 if(r.f!==B.uW){r.f=B.uW
@@ -117130,11 +117130,11 @@ $0(){return this.a.zQ(this.b)},
 $S:0}
 A.a3I.prototype={
 B(a){var s,r,q=null,p=A.l(a).ok,o=p.r,n=t.p
-o=A.ba(A.b([B.IJ,B.e0,A.bH(A.aQ(A.b([A.D("Nur Madrasah",q,q,q,q,o==null?q:o.q6(B.bp),q,q,q),B.a61],n),B.aa,B.i,B.q,0,B.x),1)],n),B.w,B.i,B.q,0,q)
+o=A.ba(A.b([B.IJ,B.e0,A.bH(A.aQ(A.b([A.D("Nur Huffaz",q,q,q,q,o==null?q:o.q6(B.bp),q,q,q),B.a60],n),B.aa,B.i,B.q,0,B.x),1)],n),B.w,B.i,B.q,0,q)
 s=p.w
 s=A.D("Nasihat",q,q,q,q,s==null?q:s.q6(B.bp),q,q,q)
 r=p.Q
-return new A.aa(B.P3,A.aQ(A.b([o,B.aH,B.TB,B.dw,A.ba(A.b([s,B.d6,B.a6_,B.ez,A.D("Agama itu nasihat",q,q,q,q,r==null?q:r.aT(B.a_),q,q,q)],n),B.w,B.i,B.q,0,q)],n),B.ar,B.i,B.q,0,B.x),q)}}
+return new A.aa(B.P3,A.aQ(A.b([o,B.aH,B.TB,B.dw,A.ba(A.b([s,B.d6,B.a5Z,B.ez,A.D("Agama itu nasihat",q,q,q,q,r==null?q:r.aT(B.a_),q,q,q)],n),B.w,B.i,B.q,0,q)],n),B.ar,B.i,B.q,0,B.x),q)}}
 A.a1P.prototype={
 B(a){var s,r,q,p,o,n=null,m=this.c,l=J.bb(m),k=A.D("Dijadualkan ("+l.gG(m)+")",n,n,n,n,n,n,n,n),j=A.b([],t.p)
 for(m=l.gaa(m);m.v();){l=m.gN()
@@ -117161,7 +117161,7 @@ i.push(j.b)
 h=j.d
 if(h!=null)i.push("("+h+")")
 i.push("")
-i.push("\u2014 Nur Madrasah: "+A.aYr())
+i.push("\u2014 Nur Huffaz: "+A.aYr())
 o=B.b.bD(i,"\n")
 n=A.jQ(2,A.aYr(),B.a1,!1)
 s=3
@@ -117213,7 +117213,7 @@ if(q==null)return r
 if(B.d.bH(q,"demo:")){s=$.cS().ch.h(0,q)
 return s==null?r:A.b64(s,B.n2,r)}return new A.yC(A.b7S(r,r,new A.zb(($.bL().a!=null?$.cS():new A.cK()).ae1(q),1,r,B.aeC),!1),new A.alg(),r,B.n2,r)},
 B(a){var s,r,q,p,o,n,m,l=this,k=null,j=l.c,i=A.l(a).ok,h=j.x
-if(h==null)h="Nur Madrasah"
+if(h==null)h="Nur Huffaz"
 s=l.arA()
 r=j.r
 q=r?new A.cr(A.dE(12),B.J0):k
@@ -118039,7 +118039,7 @@ return null},
 $S:0}
 A.aTz.prototype={
 $1(a){var s=A.b7X("Beritahu "+B.d.by(this.a.a.a)+" untuk log masuk di tab Madrasah dengan e-mel ini:\n\n"+B.d.by(this.b.a.a)+"\n\nPautan log masuk akan dihantar ke e-mel tersebut.")
-return A.kN(A.b([A.fQ(B.abC,new A.aTw(a))],t.p),s,null,B.aba)},
+return A.kN(A.b([A.fQ(B.abB,new A.aTw(a))],t.p),s,null,B.aba)},
 $S:61}
 A.aTw.prototype={
 $0(){A.bz(this.a,!1).cH(null)
@@ -119694,7 +119694,7 @@ q=A.D("Akaun aktif \xb7 "+h.ga7S()+" hari lagi",j,j,j,j,j,j,j,j)
 p=h.a
 p.toString
 p=A.D("Hingga "+A.jU(p),j,j,j,j,j,j,j,j)
-if(s)o=A.fQ(B.abG,k.d?j:k.gYG())
+if(s)o=A.fQ(B.abF,k.d?j:k.gYG())
 else o=j
 return A.hF(A.eC(!1,j,j,j,!0,j,j,j,!0,j,r,j,j,j,j,j,!1,j,j,j,j,j,p,j,q,j,o,j),j,i,j,j)}i=h.a
 n=i!=null
@@ -119936,7 +119936,7 @@ case 3:case 1:return A.q(q,r)}})
 return A.r($async$A2,r)},
 aFN(){return this.I(new A.aLT(this))},
 B(a){var s,r,q=this,p=null,o=A.he(p,p,p,p,p,p,p,p,B.a5S),n=A.l(a).ok.Q,m=t.p
-n=A.b([B.agD,B.aH,B.a62,B.ey,A.D('"Ya Tuhanku, tambahkanlah ilmuku." (Taha: 114)',p,p,p,p,n==null?p:n.aT(B.a_),B.ac,p,p),B.dw,B.a06,B.dw,A.D("Log masuk guru / waris",p,p,p,p,A.l(a).ok.r,B.ac,p,p),B.dw],m)
+n=A.b([B.agD,B.aH,B.a61,B.ey,A.D('"Ya Tuhanku, tambahkanlah ilmuku." (Taha: 114)',p,p,p,p,n==null?p:n.aT(B.a_),B.ac,p,p),B.dw,B.a06,B.dw,A.D("Log masuk guru / waris",p,p,p,p,A.l(a).ok.r,B.ac,p,p),B.dw],m)
 s=q.x
 if(s==null)n.push(A.dB(p,B.Wa,!1,p,!0,B.t,p,A.dI(),q.d,p,p,p,p,p,2,B.vA,B.N,!0,p,p,!0,p,!1,p,B.an,p,p,p,p,p,B.js,p,p,p,1,p,p,!1,"\u2022",p,p,p,new A.aLU(q),p,!1,p,p,!1,p,!0,p,B.ak,p,p,p,p,p,p,p,p,p,p,p,p,!0,B.W,p,B.aM,p,p,p,p))
 else B.b.O(n,A.b([A.D("E-mel log masuk telah dihantar ke\n"+s+'\n\nKlik pautan "Sign in" dalam e-mel itu, atau isi kod di bawah jika e-mel mengandungi kod.',p,p,p,p,B.e2,B.ac,p,p),B.as,A.dB(p,B.WO,!0,p,!0,B.t,p,A.dI(),q.e,p,p,p,p,p,2,B.T2,B.N,!0,p,p,!0,p,!1,p,B.an,p,p,p,p,p,B.cl,p,10,p,1,p,p,!1,"\u2022",p,p,p,new A.aLV(q),p,!1,p,p,!1,p,!0,p,B.ak,p,p,p,p,p,p,p,p,p,p,p,B.a9R,!0,B.ac,p,B.aM,p,p,p,p)],m))
@@ -119951,7 +119951,7 @@ else s=A.D(q.x==null?"Hantar pautan ke e-mel":"Log masuk",p,p,p,p,p,p,p,p)
 n.push(A.fQ(s,r))
 if(q.x!=null){s=q.r
 r=A.dA(!1,B.acs,p,p,!0,p,p,s?p:q.gaFM(),p,p)
-B.b.O(n,A.b([B.cv,A.ba(A.b([r,A.dA(!1,B.abK,p,p,!0,p,p,s?p:q.ga1v(),p,p)],m),B.w,B.dT,B.q,0,p)],m))}n.push(B.aH)
+B.b.O(n,A.b([B.cv,A.ba(A.b([r,A.dA(!1,B.abJ,p,p,!0,p,p,s?p:q.ga1v(),p,p)],m),B.w,B.dT,B.q,0,p)],m))}n.push(B.aH)
 m=q.x==null?"Tiada kata laluan. Kami akan hantar pautan log masuk ke e-mel anda. Belum ada akaun? Hubungi admin madrasah.":"Tiada e-mel? Semak folder Spam, atau tunggu seminit dan hantar semula."
 n.push(A.D(m,p,p,p,p,A.l(a).ok.Q,B.ac,p,p))
 n.push(B.qp)
@@ -121049,7 +121049,7 @@ r=s.lo(j,new A.azC()).gG(0)
 q=this.a
 p=this.b
 o=t.p
-n=A.ba(A.b([A.bH(A.D(A.jU(new A.aD(Date.now(),0,!1)),k,k,k,k,p.w,k,k,k),1),B.a5Z],o),B.w,B.i,B.q,0,k)
+n=A.ba(A.b([A.bH(A.D(A.jU(new A.aD(Date.now(),0,!1)),k,k,k,k,p.w,k,k,k),1),B.a5Y],o),B.w,B.i,B.q,0,k)
 m=s.gai(j)?"Tiada tugas":""+r+" / "+s.gG(j)+" selesai"
 l=p.e
 n=A.b([n,B.b0,A.D(m,k,k,k,k,l==null?k:l.S8(B.E,B.bp),k,k,k)],o)
@@ -121177,7 +121177,7 @@ $0(){var s=this.a
 s.e=s.d.xW(s.a.c.a)},
 $S:0}
 A.aWk.prototype={
-$1(a){var s=null,r=A.D("Tambah waris \xb7 "+this.a.a.c.b,s,s,s,s,s,s,s,s),q=t.p,p=A.aQ(A.b([A.dB(s,B.ai,!0,s,!0,B.t,s,A.dI(),this.b,s,s,s,s,s,2,B.T7,B.N,!0,s,s,!0,s,!1,s,B.an,s,s,s,s,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.ak,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.W,s,B.GZ,s,s,s,s),B.as,A.dB(s,B.ai,!1,s,!0,B.t,s,A.dI(),this.c,s,s,s,s,s,2,B.SU,B.N,!0,s,s,!0,s,!1,s,B.an,s,s,s,s,s,B.js,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.ak,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.W,s,B.aM,s,s,s,s),B.as,B.abH],q),B.w,B.i,B.a5,0,B.x)
+$1(a){var s=null,r=A.D("Tambah waris \xb7 "+this.a.a.c.b,s,s,s,s,s,s,s,s),q=t.p,p=A.aQ(A.b([A.dB(s,B.ai,!0,s,!0,B.t,s,A.dI(),this.b,s,s,s,s,s,2,B.T7,B.N,!0,s,s,!0,s,!1,s,B.an,s,s,s,s,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.ak,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.W,s,B.GZ,s,s,s,s),B.as,A.dB(s,B.ai,!1,s,!0,B.t,s,A.dI(),this.c,s,s,s,s,s,2,B.SU,B.N,!0,s,s,!0,s,!1,s,B.an,s,s,s,s,s,B.js,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.ak,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.W,s,B.aM,s,s,s,s),B.as,B.abG],q),B.w,B.i,B.a5,0,B.x)
 return A.kN(A.b([A.dA(!1,B.d8,s,s,!0,s,s,new A.aWi(a),s,s),A.fQ(B.ac_,new A.aWj(a))],q),p,s,r)},
 $S:61}
 A.aWi.prototype={
@@ -121344,7 +121344,7 @@ q=A.dE(14)
 p=t.p
 o=A.Ah(A.et(B.b3,A.b([A.b4N(B.il,B.E,k,k,k,k,k,4,h?0:B.e.cX(i.m9(i.c)/g,0,1),k),B.Sd],p),B.t,B.GI,k),42)
 n=j.x
-n=A.ba(A.b([A.D("Ulangan Hafiz",k,k,k,k,n==null?k:n.q6(B.bp),k,k,k),B.d6,B.a60],p),B.w,B.i,B.q,0,k)
+n=A.ba(A.b([A.D("Ulangan Hafiz",k,k,k,k,n==null?k:n.q6(B.bp),k,k,k),B.d6,B.a6_],p),B.w,B.i,B.q,0,k)
 m=j.Q
 o=A.b([o,B.e0,A.bH(A.aQ(A.b([n,B.e1,A.D(s,1,B.aD,k,k,m==null?k:m.aT(B.a_),k,k,k)],p),B.aa,B.dT,B.q,0,B.x),1)],p)
 if(!h&&i.gTn()>0){h=i.gTn()
@@ -122028,7 +122028,7 @@ $0(){var s=this.b
 return this.a.f=s.ga2(s)},
 $S:0}
 A.Wb.prototype={
-B(a){return new A.GF(B.aep,"Nur Madrasah",A.bba(),A.bba(),B.Hi,!1,null)}}
+B(a){return new A.GF(B.aep,"Nur Huffaz",A.bba(),A.bba(),B.Hi,!1,null)}}
 A.Kh.prototype={
 S(){return new A.a9D()}}
 A.a9D.prototype={
@@ -122251,7 +122251,7 @@ $S:0}
 A.aN9.prototype={
 $1(a){var s=null,r=this.a,q=new A.aNa(a,r)
 r=A.dB(s,B.ai,!0,s,!0,B.t,s,A.dI(),r,s,s,s,s,s,2,B.SZ,B.N,!0,s,s,!0,s,!1,s,B.an,s,s,s,s,s,B.cl,s,s,s,1,s,s,!1,"\u2022",s,s,s,new A.aN7(q),s,!1,s,s,!1,s,!0,s,B.ak,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.W,s,B.aM,s,s,s,s)
-return A.kN(A.b([A.dA(!1,B.d8,s,s,!0,s,s,new A.aN8(a),s,s),A.fQ(B.ac1,q)],t.p),r,s,B.abF)},
+return A.kN(A.b([A.dA(!1,B.d8,s,s,!0,s,s,new A.aN8(a),s,s),A.fQ(B.ac1,q)],t.p),r,s,B.abE)},
 $S:61}
 A.aNa.prototype={
 $0(){var s=A.e8(B.d.by(this.b.a.a),null)
@@ -122288,7 +122288,7 @@ r=s.gcs(k)
 if(A.xs()==null)q=B.abQ
 else if(r){p=s.ga2(k).c
 o=t.p
-q=A.aQ(A.b([A.ba(A.b([B.S8,B.jk,A.D(s.gG(k)===1?"Sudah dibaca":"Dibaca "+s.gG(k)+" kali",m,m,m,m,B.a7H,m,m,m)],o),B.w,B.i,B.q,0,m),B.e1,A.D("Terakhir: "+A.j1(p)+" \xb7 "+(B.d.ct(B.f.k(A.iO(p)),2,"0")+":"+B.d.ct(B.f.k(A.iP(p)),2,"0")),m,m,m,m,B.cn,m,m,m)],o),B.aa,B.i,B.a5,0,B.x)}else q=B.abI
+q=A.aQ(A.b([A.ba(A.b([B.S8,B.jk,A.D(s.gG(k)===1?"Sudah dibaca":"Dibaca "+s.gG(k)+" kali",m,m,m,m,B.a7H,m,m,m)],o),B.w,B.i,B.q,0,m),B.e1,A.D("Terakhir: "+A.j1(p)+" \xb7 "+(B.d.ct(B.f.k(A.iO(p)),2,"0")+":"+B.d.ct(B.f.k(A.iP(p)),2,"0")),m,m,m,m,B.cn,m,m,m)],o),B.aa,B.i,B.a5,0,B.x)}else q=B.abH
 s=A.dz(m,m,m,m,B.oR,m,m,m,l<604?new A.aOe(n):m,m,m,m,m,"Muka seterusnya")
 s=A.b([s,A.dz(m,m,m,m,B.he,m,m,m,l>1?new A.aOf(n):m,m,m,m,m,"Muka sebelumnya"),B.m4,A.bH(q,1),B.d6],t.p)
 if(A.xs()!=null){l=n.e
@@ -129764,10 +129764,10 @@ B.aa=new A.tD(0,"start")
 B.x=new A.aBk(1,"down")
 B.dl=new A.iD(800)
 B.a9Z=new A.x(!0,null,null,null,null,null,20,B.dl,null,-0.5,null,null,1.1,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.abz=new A.aH("Nur Madrasah",null,B.a9Z,null,null,null,null,null,null,null,null)
-B.a5Y=new A.h4("\u0646\u0648\u0631 \u0627\u0644\u0645\u062f\u0631\u0633\u0629",12,null,null,null)
-B.X5=s([B.abz,B.a5Y],t.p)
-B.MY=new A.nx(B.a8,B.i,B.a5,B.aa,null,B.x,null,0,B.X5,null)
+B.abK=new A.aH("Nur Huffaz",null,B.a9Z,null,null,null,null,null,null,null,null)
+B.a62=new A.h4("\u0646\u0648\u0631 \u0627\u0644\u062d\u0641\u0627\u0638",12,null,null,null)
+B.X2=s([B.abK,B.a62],t.p)
+B.MY=new A.nx(B.a8,B.i,B.a5,B.aa,null,B.x,null,0,B.X2,null)
 B.nA=new A.xW(0,"none")
 B.tO=new A.xW(1,"waiting")
 B.tP=new A.xW(2,"active")
@@ -129956,8 +129956,8 @@ B.N=new A.Tz(1,"start")
 B.NU=new A.TB(null)
 B.NV=new A.EV(null,null,null,null,null,null,null,null,null)
 B.ahN=new A.afC(0,"all")
-B.abE=new A.aH("\u2014 Belum ditetapkan \u2014",null,null,null,null,null,null,null,null,null,null)
-B.NW=new A.k3(null,B.abE,B.dc,null,t.k9)
+B.abD=new A.aH("\u2014 Belum ditetapkan \u2014",null,null,null,null,null,null,null,null,null,null)
+B.NW=new A.k3(null,B.abD,B.dc,null,t.k9)
 B.NX=new A.yg(null,null,null,null)
 B.b6=new A.b2(1e5)
 B.ei=new A.b2(1e6)
@@ -130580,8 +130580,8 @@ B.vZ=s(["text","multiline","number","phone","datetime","emailAddress","url","vis
 B.U2=s([239,191,189],t.t)
 B.Qx=new A.aJ(57943,"MaterialIcons",!1)
 B.S3=new A.b3(B.Qx,null,null,null,null)
-B.abB=new A.aH("Urus waris",null,null,null,null,null,null,null,null,null,null)
-B.TV=new A.us(B.S3,B.abB,null,null,null,null,null,null,null,null,!0,null,null,!1,null,null,null,!1,null,null,null,null,null,null,null,null,!0,null,null)
+B.abA=new A.aH("Urus waris",null,null,null,null,null,null,null,null,null,null)
+B.TV=new A.us(B.S3,B.abA,null,null,null,null,null,null,null,null,!0,null,null,!1,null,null,null,!1,null,null,null,null,null,null,null,null,!0,null,null)
 B.a0X=new A.iN("waris",!0,B.TV,null,t.wI)
 B.Qt=new A.aJ(57882,"MaterialIcons",!1)
 B.Sm=new A.b3(B.Qt,null,null,null,null)
@@ -130627,8 +130627,8 @@ B.UH=s([B.rc,B.Ie],A.ay("F<Og>"))
 B.w_=s(["January","February","March","April","May","June","July","August","September","October","November","December"],t.s)
 B.VF=s([0.41233895,0.35762064,0.18051042],t.n)
 B.Vb=s([0.2126,0.7152,0.0722],t.n)
-B.X2=s([0.01932141,0.11916382,0.95034478],t.n)
-B.UJ=s([B.VF,B.Vb,B.X2],t.zg)
+B.X3=s([0.01932141,0.11916382,0.95034478],t.n)
+B.UJ=s([B.VF,B.Vb,B.X3],t.zg)
 B.w0=s([0,4,12,1,5,13,3,7,15],t.t)
 B.UO=s([65533],t.t)
 B.UQ=s(["Isn","Sel","Rab","Kha","Jum","Sab","Ahd"],t.s)
@@ -131027,8 +131027,8 @@ B.X1=s([B.JA,B.JJ],t.d)
 B.PJ=new A.l_(0,"totp")
 B.PK=new A.l_(1,"phone")
 B.PL=new A.l_(2,"webauthn")
-B.X3=s([B.PJ,B.PK,B.PL,B.uQ],A.ay("F<l_>"))
-B.X4=s(["pointerdown","pointermove","pointerleave","pointerup","pointercancel","touchstart","touchend","touchmove","touchcancel","mousedown","mousemove","mouseleave","mouseup","wheel"],t.s)
+B.X4=s([B.PJ,B.PK,B.PL,B.uQ],A.ay("F<l_>"))
+B.X5=s(["pointerdown","pointermove","pointerleave","pointerup","pointercancel","touchstart","touchend","touchmove","touchcancel","mousedown","mousemove","mouseleave","mouseup","wheel"],t.s)
 B.Zo=new A.cB("d-m1","Ahmad Faris","d-guru1",null,!0)
 B.Zn=new A.cB("d-m2","Nur Aisyah","d-guru2",null,!0)
 B.Zq=new A.cB("d-m3","Muhammad Hakim","d-guru1",null,!0)
@@ -132217,8 +132217,8 @@ B.P7=new A.a4(16,4,16,0)
 B.qI=new A.x(!0,null,null,null,null,null,12,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.abi=new A.aH("Ketik mana-mana ayat untuk melihat terjemahannya.",null,B.qI,null,null,null,null,null,null,null,null)
 B.a0_=new A.aa(B.P7,B.abi,null)
-B.abA=new A.aH("Belum ada waris murid anda yang membayar langganan. Anda akan menerima notifikasi apabila waris membayar.",null,null,B.ac,null,null,null,null,null,null,null)
-B.a00=new A.aa(B.h4,B.abA,null)
+B.abz=new A.aH("Belum ada waris murid anda yang membayar langganan. Anda akan menerima notifikasi apabila waris membayar.",null,null,B.ac,null,null,null,null,null,null,null)
+B.a00=new A.aa(B.h4,B.abz,null)
 B.Pp=new A.a4(48,48,48,48)
 B.BN=new A.aa(B.Pp,B.cd,null)
 B.ac3=new A.aH("Tiada pengumuman.",null,null,B.ac,null,null,null,null,null,null,null)
@@ -132260,8 +132260,8 @@ B.a0R=new A.zt(3,"scale")
 B.a0S=new A.zt(4,"unknown")
 B.abw=new A.aH("Padam",null,null,null,null,null,null,null,null,null,null)
 B.a0U=new A.iN("padam",!0,B.abw,null,t.wI)
-B.abJ=new A.aH("Tetapkan guru diselia",null,null,null,null,null,null,null,null,null,null)
-B.a0V=new A.iN("guru",!0,B.abJ,null,t.wI)
+B.abI=new A.aH("Tetapkan guru diselia",null,null,null,null,null,null,null,null,null,null)
+B.a0V=new A.iN("guru",!0,B.abI,null,t.wI)
 B.acr=new A.aH("Padam akaun",null,null,null,null,null,null,null,null,null,null)
 B.a0Z=new A.iN("padam",!0,B.acr,null,t.wI)
 B.He=new A.aH("Log keluar",null,null,null,null,null,null,null,null,null,null)
@@ -132372,8 +132372,8 @@ B.a2f=new A.vs(B.az,B.i,B.q,B.w,null,B.x,null,0,B.W1,null)
 B.St=new A.b3(B.vl,16,B.E,null,null)
 B.m4=new A.b0(4,null,null,null)
 B.Hd=new A.x(!0,B.E,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.abD=new A.aH("Penulis nasihat",null,B.Hd,null,null,null,null,null,null,null,null)
-B.Vz=s([B.St,B.m4,B.abD],t.p)
+B.abC=new A.aH("Penulis nasihat",null,B.Hd,null,null,null,null,null,null,null,null)
+B.Vz=s([B.St,B.m4,B.abC],t.p)
 B.a2g=new A.vs(B.az,B.i,B.q,B.w,null,B.x,null,0,B.Vz,null)
 B.a2h=new A.Iq(1333)
 B.pJ=new A.Iq(2222)
@@ -132782,11 +132782,11 @@ B.a5X=new A.ku("Penyelia","\u0627\u0644\u0645\u064f\u0634\u0652\u0631\u0650\u064
 B.qy=new A.azP("tap")
 B.qz=new A.AE(20,12)
 B.ai1=new A.azR(0,"dontCare")
-B.a5Z=new A.h4("\u0645\u0647\u0627\u0645 \u0627\u0644\u064a\u0648\u0645",18,null,null,null)
-B.a6_=new A.h4("\u0627\u0644\u062f\u0650\u0651\u064a\u0646\u064f \u0627\u0644\u0646\u064e\u0651\u0635\u0650\u064a\u062d\u064e\u0629\u064f",15,B.E,null,null)
-B.a60=new A.h4("\u0627\u0644\u0645\u064f\u0631\u064e\u0627\u062c\u064e\u0639\u064e\u0629",12,B.E,null,null)
-B.a61=new A.h4("\u0646\u0648\u0631 \u0627\u0644\u0645\u062f\u0631\u0633\u0629",13,B.E,null,null)
-B.a62=new A.h4("\u0631\u064e\u0628\u0650\u0651 \u0632\u0650\u062f\u0652\u0646\u0650\u064a \u0639\u0650\u0644\u0652\u0645\u064b\u0627",26,null,B.ac,null)
+B.a5Y=new A.h4("\u0645\u0647\u0627\u0645 \u0627\u0644\u064a\u0648\u0645",18,null,null,null)
+B.a5Z=new A.h4("\u0627\u0644\u062f\u0650\u0651\u064a\u0646\u064f \u0627\u0644\u0646\u064e\u0651\u0635\u0650\u064a\u062d\u064e\u0629\u064f",15,B.E,null,null)
+B.a6_=new A.h4("\u0627\u0644\u0645\u064f\u0631\u064e\u0627\u062c\u064e\u0639\u064e\u0629",12,B.E,null,null)
+B.a60=new A.h4("\u0646\u0648\u0631 \u0627\u0644\u062d\u0641\u0627\u0638",13,B.E,null,null)
+B.a61=new A.h4("\u0631\u064e\u0628\u0650\u0651 \u0632\u0650\u062f\u0652\u0646\u0650\u064a \u0639\u0650\u0644\u0652\u0645\u064b\u0627",26,null,B.ac,null)
 B.a63=new A.h4("\u0627\u0644\u062e\u064e\u062a\u0652\u0645",14,B.E,null,null)
 B.a64=new A.h4("\u062d\u064e\u064a\u064e\u0651 \u0639\u064e\u0644\u064e\u0649 \u0627\u0644\u0635\u064e\u0651\u0644\u064e\u0627\u0629\u0650",16,null,B.ac,null)
 B.qA=new A.AG(1000,30)
@@ -133156,13 +133156,13 @@ B.d8=new A.aH("Batal",null,null,null,null,null,null,null,null,null,null)
 B.a8E=new A.x(!0,B.E,null,null,null,null,11,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.abs=new A.aH("Ulang hari ini",null,B.a8E,null,null,null,null,null,null,null,null)
 B.abv=new A.aH("Simpan rekod",null,null,null,null,null,null,null,null,null,null)
-B.abC=new A.aH("OK",null,null,null,null,null,null,null,null,null,null)
-B.abF=new A.aH("Pergi ke muka surat",null,null,null,null,null,null,null,null,null,null)
-B.abG=new A.aH("Perbaharui",null,null,null,null,null,null,null,null,null,null)
-B.abH=new A.aH("Jika e-mel ini belum berdaftar, akaun waris baharu dicipta. Waris log masuk dengan e-mel ini sahaja (tiada kata laluan), kemudian membayar langganan untuk melihat hafalan anak.",null,B.cn,null,null,null,null,null,null,null,null)
+B.abB=new A.aH("OK",null,null,null,null,null,null,null,null,null,null)
+B.abE=new A.aH("Pergi ke muka surat",null,null,null,null,null,null,null,null,null,null)
+B.abF=new A.aH("Perbaharui",null,null,null,null,null,null,null,null,null,null)
+B.abG=new A.aH("Jika e-mel ini belum berdaftar, akaun waris baharu dicipta. Waris log masuk dengan e-mel ini sahaja (tiada kata laluan), kemudian membayar langganan untuk melihat hafalan anak.",null,B.cn,null,null,null,null,null,null,null,null)
 B.Hc=new A.x(!0,B.a_,null,null,null,null,13,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.abI=new A.aH("Belum ditanda",null,B.Hc,null,null,null,null,null,null,null,null)
-B.abK=new A.aH("Hantar semula",null,null,null,null,null,null,null,null,null,null)
+B.abH=new A.aH("Belum ditanda",null,B.Hc,null,null,null,null,null,null,null,null)
+B.abJ=new A.aH("Hantar semula",null,null,null,null,null,null,null,null,null,null)
 B.abL=new A.aH("Murid baharu",null,null,null,null,null,null,null,null,null,null)
 B.abM=new A.aH("Ulang lagi",null,null,null,null,null,null,null,null,null,null)
 B.abO=new A.aH("Tanda ulangan",null,null,null,null,null,null,null,null,null,null)
